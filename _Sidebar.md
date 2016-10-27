@@ -3,4 +3,4 @@
 [Items](https://github.com/Satran1000/Jimtonia/wiki/Items "Jimtonia - Items")  
 [Classes](https://github.com/Satran1000/Jimtonia/wiki/Classes "Jimtonia - Classes")  
 [Races](https://github.com/Satran1000/Jimtonia/wiki/Races "Jimtonia - Races")  
-[Races](https://github.com/Satran1000/Jimtonia/wiki/Enemies "Jimtonia - Enemies")  
+[Enemies](https://github.com/Satran1000/Jimtonia/wiki/Enemies "Jimtonia - Enemies")  
