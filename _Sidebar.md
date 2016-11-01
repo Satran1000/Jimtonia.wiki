@@ -1,6 +1,7 @@
 [Home](https://github.com/Satran1000/Jimtonia/wiki/ "Jimtonia - Home")  
 [About](https://github.com/Satran1000/Jimtonia/wiki/About "Jimtonia - About")  
 [Items](https://github.com/Satran1000/Jimtonia/wiki/Items "Jimtonia - Items")  
+[- Potions](https://github.com/Satran1000/Jimtonia/wiki/Pot "Jimtonia - Items")  
 [Classes](https://github.com/Satran1000/Jimtonia/wiki/Classes "Jimtonia - Classes")  
 [Races](https://github.com/Satran1000/Jimtonia/wiki/Races "Jimtonia - Races")  
 [Enemies](https://github.com/Satran1000/Jimtonia/wiki/Enemies "Jimtonia - Enemies")  
